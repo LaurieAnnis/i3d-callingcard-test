@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 241,
+    "left": 0,
+    "width": 1080,
+    "height": 1440,
+    "isRotated": true,
+    "originalWidth": 1080,
+    "originalHeight": 1920
+  },
+  "imagePath": "image-targets/U3DPlatformHeaderBGGrid_luminance.png",
+  "metadata": null,
+  "name": "U3DPlatformHeaderBGGrid",
+  "resources": {
+    "originalImage": "U3DPlatformHeaderBGGrid_original.png",
+    "croppedImage": "U3DPlatformHeaderBGGrid_cropped.png",
+    "thumbnailImage": "U3DPlatformHeaderBGGrid_thumbnail.png",
+    "luminanceImage": "U3DPlatformHeaderBGGrid_luminance.png"
+  },
+  "created": 1797362766176,
+  "updated": 1797363761671
+}
